@@ -1,0 +1,345 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* TestHub Lab Design System - Scientific precision meets modern elegance */
+
+@layer base {
+  :root {
+    /* Core Brand Colors */
+    --background: 218 100% 99%;
+    --foreground: 215 25% 15%;
+
+    /* Environmental Blue Palette */
+    --primary: 207 80% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 207 70% 65%;
+    --primary-deep: 207 90% 45%;
+
+    /* Clean Laboratory Whites & Grays */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+    --secondary: 215 100% 97%;
+    --secondary-foreground: 215 25% 20%;
+
+    /* Accent Green - Scientific Growth */
+    --accent: 145 70% 50%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 145 60% 90%;
+
+    /* Subtle Scientific Tones */
+    --muted: 215 20% 95%;
+    --muted-foreground: 215 15% 45%;
+    
+    /* Interactive Elements */
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+    --border: 215 20% 88%;
+    --input: 215 20% 95%;
+    --ring: 215 85% 45%;
+
+    /* Status Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 145 70% 50%;
+    --warning: 45 95% 55%;
+
+    /* Design System Enhancements */
+    --gradient-primary: linear-gradient(135deg, hsl(207 90% 45%), hsl(207 70% 65%));
+    --gradient-hero: linear-gradient(135deg, hsl(207 90% 45%) 0%, hsl(207 70% 65%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(215 100% 99%) 100%);
+    --gradient-surface: linear-gradient(180deg, hsl(215 100% 99%) 0%, hsl(215 20% 97%) 100%);
+    
+    /* Elegant Shadows */
+    --shadow-soft: 0 4px 20px -2px hsl(215 25% 15% / 0.08);
+    --shadow-medium: 0 8px 30px -5px hsl(215 25% 15% / 0.12);
+    --shadow-strong: 0 20px 50px -10px hsl(215 25% 15% / 0.15);
+    --shadow-glow: 0 0 40px hsl(215 85% 55% / 0.3);
+
+    /* Smooth Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Laboratory Theme */
+    --background: 215 25% 8%;
+    --foreground: 215 20% 95%;
+
+    --card: 215 25% 10%;
+    --card-foreground: 215 20% 95%;
+
+    --primary: 207 70% 65%;
+    --primary-foreground: 215 25% 8%;
+    --primary-glow: 207 60% 75%;
+
+    --secondary: 215 25% 12%;
+    --secondary-foreground: 215 20% 90%;
+
+    --accent: 145 70% 55%;
+    --accent-foreground: 215 25% 8%;
+    --accent-light: 145 60% 20%;
+
+    --muted: 215 25% 15%;
+    --muted-foreground: 215 15% 65%;
+
+    --popover: 215 25% 10%;
+    --popover-foreground: 215 20% 95%;
+
+    --border: 215 25% 18%;
+    --input: 215 25% 12%;
+    --ring: 215 85% 55%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(207 90% 45%), hsl(207 60% 75%));
+    --gradient-hero: linear-gradient(135deg, hsl(207 90% 45%) 0%, hsl(207 60% 75%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(215 25% 10%) 0%, hsl(215 25% 12%) 100%);
+    --shadow-glow: 0 0 40px hsl(215 85% 55% / 0.4);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--secondary)) 100%);
+    min-height: 100vh;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* RTL Support */
+  html.rtl {
+    direction: rtl;
+  }
+
+  html.rtl body {
+    font-family: 'Cairo', 'Inter', system-ui, sans-serif;
+  }
+
+  /* RTL-aware spacing utilities */
+  html.rtl .space-x-2 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+
+  html.rtl .space-x-3 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+
+  html.rtl .space-x-4 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+
+  html.rtl .space-x-6 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+
+  html.rtl .space-x-8 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+
+  /* RTL margin adjustments */
+  html.rtl .ml-2 {
+    margin-left: 0;
+    margin-right: 0.5rem;
+  }
+
+  html.rtl .mr-2 {
+    margin-right: 0;
+    margin-left: 0.5rem;
+  }
+
+  html.rtl .ml-4 {
+    margin-left: 0;
+    margin-right: 1rem;
+  }
+
+  html.rtl .mr-4 {
+    margin-right: 0;
+    margin-left: 1rem;
+  }
+
+  /* RTL text alignment (do not invert Tailwind utilities) */
+  html.rtl .text-left {
+    text-align: left;
+  }
+
+  html.rtl .text-right {
+    text-align: right;
+  }
+
+  /* Ensure typography/prose content aligns correctly in RTL */
+  html.rtl .prose,
+  html.rtl .prose :where(h1, h2, h3, h4, h5, h6, p, li) {
+    text-align: right;
+  }
+
+  html.rtl .prose ul,
+  html.rtl .prose ol {
+    padding-right: 1.5rem;
+    padding-left: 0;
+  }
+
+  /* RTL flex direction for specific layouts */
+  html.rtl .rtl\:flex-row-reverse {
+    flex-direction: row-reverse;
+  }
+
+  /* RTL-aware absolute positioning */
+  html.rtl .left-0 {
+    left: auto;
+    right: 0;
+  }
+
+  html.rtl .right-0 {
+    right: auto;
+    left: 0;
+  }
+
+  html.rtl .left-4 {
+    left: auto;
+    right: 1rem;
+  }
+
+  html.rtl .right-4 {
+    right: auto;
+    left: 1rem;
+  }
+
+  /* RTL border radius adjustments */
+  html.rtl .border-l-2 {
+    border-left-width: 0;
+    border-right-width: 2px;
+  }
+
+  /* RTL padding adjustments */
+  html.rtl .pl-4 {
+    padding-left: 0;
+    padding-right: 1rem;
+  }
+
+  html.rtl .pr-4 {
+    padding-right: 0;
+    padding-left: 1rem;
+  }
+
+  /* RTL translate adjustments */
+  html.rtl .group-hover\:translate-x-1:hover {
+    transform: translateX(-0.25rem);
+  }
+}
+
+@layer components {
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  
+  .card-gradient {
+    background: var(--gradient-card);
+  }
+  
+  .surface-gradient {
+    background: var(--gradient-surface);
+  }
+  
+  .shadow-elegant {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-spring {
+    transition: var(--transition-spring);
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  
+  .animate-slide-in {
+    animation: slideIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Embla Carousel Styles */
+.embla {
+  overflow: hidden;
+}
+
+.embla__container {
+  display: flex;
+}
+
+.embla__slide {
+  flex: 0 0 100%;
+  min-width: 0;
+}

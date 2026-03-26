@@ -1,0 +1,556 @@
+{
+  "nav": {
+    "home": "Home",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "accreditation": "Accreditation",
+    "companyProfile": "Company Profile",
+    "career": "Career",
+    "contactUs": "Contact Us",
+    "gallery": "Gallery",
+    "sendRequest": "Send a Request"
+  },
+  "hero": {
+    "testRequest": "Request A Test",
+    "title1": "Analytical Testing",
+    "title2": "Laboratory",
+    "description": "Delivering precise analytical testing services with cutting-edge technology and certified expertise for environmental and chemical analysis.",
+    "aboutUs": "About Us",
+    "ourServices": "Our Services",
+    "stats": {
+      "support": "24/7",
+      "supportLabel": "Support Available",
+      "samples": "4000+",
+      "samplesLabel": "Sample Test Monthly",
+      "accredited": "Accredited",
+      "accreditedLabel": "ISO/IEC 17205",
+      "serving": "Serving",
+      "servingLabel": "Chemical & Environmental"
+    }
+  },
+  "about": {
+    "badge": "About Our Laboratory",
+    "title": "Middle East Environmental Laboratories W.L.L.",
+    "description": "Middle East Environmental Laboratories W.L.L. delivers high-quality, reliable environmental testing services that support compliance, sustainability, and informed decision-making.",
+    "features": {
+      "facilities": "Purpose-built testing facilities",
+      "guidance": "Expert technical guidance",
+      "services": "Comprehensive analytical services",
+      "quality": "Quality assurance protocols",
+      "compliance": "Regulatory compliance support",
+      "equipment": "Advanced testing equipment"
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "The mission of Middle East Environmental Laboratories W.L.L. is to provide accurate, timely, and trusted environmental testing and analysis services"
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To provide superior services in Laboratory needs that advance the well-being of our community and this can only be achieved through our quality and differentiation"
+    },
+    "stats": {
+      "iso": "ISO",
+      "isoCertified": "Certified",
+      "epa": "EPA",
+      "epaApproved": "Approved",
+      "turnaround": "48hr",
+      "turnaroundLabel": "Turnaround"
+    }
+  },
+  "services": {
+    "badge": "Our Services",
+    "title": "Comprehensive Laboratory Testing Services",
+    "description": "We offer a comprehensive range of analytical services tailored to your specific needs, combined with the capacity to provide expert support and technical guidance.",
+    "knowMore": "Know More",
+    "viewAll": "View All Services",
+    "categories": {
+      "environmental": "Environmental Testing",
+      "waste": "Waste Management",
+      "health": "Health & Safety",
+      "energy": "Energy & Petroleum",
+      "conditioning": "Condition Monitoring",
+      "food": "Food Safety",
+      "environmental_services": "Environmental Services",
+      "microbiology": "Microbiology",
+      "chemistry": "Chemistry",
+      "physical": "Physical Testing",
+      "sampling": "Sampling Services",
+      "hazardous": "Hazardous Materials",
+      "support": "Technical Support"
+    }
+  },
+  "servicesPage": {
+    "badge": "Testing Services",
+    "title": "Our Testing Services",
+    "heroDescription": "Comprehensive analytical testing solutions across multiple industries with state-of-the-art equipment and expert analysis.",
+    "completeSolutions": {
+      "title": "Complete Testing Solutions",
+      "description": "Our laboratory offers a comprehensive range of analytical testing services designed to meet the diverse needs of various industries and regulatory requirements."
+    },
+    "whyChoose": {
+      "title": "Why Choose Our Testing Services",
+      "description": "Our commitment to excellence and precision ensures that you receive accurate, reliable results.",
+      "equipment": {
+        "title": "State-of-the-Art Equipment",
+        "description": "Latest analytical instruments and testing technologies"
+      },
+      "quality": {
+        "title": "Certified Quality",
+        "description": "Accredited laboratory with international quality standards"
+      },
+      "turnaround": {
+        "title": "Fast Turnaround",
+        "description": "Quick and efficient testing with reliable delivery times"
+      },
+      "analysis": {
+        "title": "Expert Analysis",
+        "description": "Professional interpretation and detailed reporting"
+      }
+    },
+    "cta": {
+      "title": "Need Testing Services?",
+      "description": "Contact us today to discuss your testing requirements.",
+      "requestQuote": "Request Quote",
+      "learnAboutUs": "Learn About Us"
+    }
+  },
+  "accreditation": {
+    "hero": {
+      "badge": "Quality Certification",
+      "title": "Accreditation & Certifications",
+      "description": "Our laboratory maintains the highest standards through rigorous accreditation processes and continuous quality improvement.",
+      "imageAlt": "Accreditation and quality assurance"
+    },
+    "certificates": {
+      "title": "View Our Certificates",
+      "description": "Browse through our official accreditation certificates and scope documents"
+    },
+    "certifications": {
+      "iso17025": "General requirements for the competence of testing and calibration laboratories",
+      "iso9001": "Quality management systems - Requirements",
+      "dubaiMunicipalityTitle": "Dubai Municipality Approval",
+      "dubaiMunicipality": "Authorized laboratory for environmental and food testing",
+      "esmaTitle": "ESMA Accreditation",
+      "esma": "Emirates Authority for Standardization and Metrology recognition"
+    },
+    "status": {
+      "accredited": "Accredited",
+      "certified": "Certified",
+      "approved": "Approved"
+    },
+    "benefits": {
+      "qualityAssurance": {
+        "title": "Quality Assurance",
+        "description": "Ensures consistent, accurate, and reliable test results"
+      },
+      "internationalRecognition": {
+        "title": "International Recognition",
+        "description": "Results accepted worldwide by regulatory bodies"
+      },
+      "regulatoryCompliance": {
+        "title": "Regulatory Compliance",
+        "description": "Meet all local and international testing standards"
+      },
+      "continuousImprovement": {
+        "title": "Continuous Improvement",
+        "description": "Regular audits ensure ongoing excellence"
+      }
+    },
+    "benefitsSection": {
+      "title": "Benefits of Our Accreditation",
+      "description": "Our accredited status ensures that you receive the highest quality testing services with results you can trust and rely upon."
+    },
+    "commitment": {
+      "title": "Our Commitment to Quality",
+      "paragraph1": "Middle East Environmental Laboratories Co. is committed to maintaining the highest standards of quality in all our testing services.",
+      "paragraph2": "We undergo regular external audits and proficiency testing to ensure our continued compliance with international standards.",
+      "paragraph3": "This commitment to quality ensures that our clients receive accurate, reliable results that are recognized worldwide."
+    },
+    "cta": {
+      "title": "Trust Our Accredited Services",
+      "description": "Choose our accredited laboratory for reliable, internationally recognized testing results.",
+      "getQuote": "Get Testing Quote",
+      "viewServices": "View Services"
+    }
+  },
+  "career": {
+    "hero": {
+      "badge": "Join Our Team",
+      "title": "Career Opportunities",
+      "description": "Build your career with us and be part of a leading analytical laboratory that's shaping the future of environmental and chemical testing.",
+      "imageAlt": "Join our laboratory team"
+    },
+    "whyWorkWithUs": {
+      "title": "Why Choose Our Laboratory",
+      "description": "Join a dynamic team of professionals dedicated to excellence in analytical testing and environmental protection."
+    },
+    "benefits": {
+      "professionalGrowth": {
+        "title": "Professional Growth",
+        "description": "Continuous learning opportunities and career advancement"
+      },
+      "modernFacilities": {
+        "title": "Modern Facilities",
+        "description": "Work with state-of-the-art equipment and technology"
+      },
+      "trainingPrograms": {
+        "title": "Training Programs",
+        "description": "Regular training and skill development programs"
+      },
+      "teamEnvironment": {
+        "title": "Team Environment",
+        "description": "Collaborative and supportive work culture"
+      }
+    },
+    "cta": {
+      "title": "Start Your Career Journey",
+      "description": "Join us in making a positive impact through analytical excellence and environmental protection.",
+      "contactHR": "Contact HR",
+      "learnMore": "Learn More"
+    }
+  },
+  "contact": {
+    "badge": "Laboratory Inquiry",
+    "title": "Laboratory Inquiry Form",
+    "description": "Start your testing request in one minute",
+    "hero": {
+      "badge": "Get In Touch",
+      "title": "Contact Us",
+      "description": "Ready to discuss your testing requirements? Our team of experts is here to provide you with the analytical solutions you need.",
+      "imageAlt": "Contact our laboratory"
+    },
+    "infoSection": {
+      "title": "Get In Touch With Us",
+      "description": "Contact our team through any of the following channels."
+    },
+    "info": {
+      "location": {
+        "title": "Location",
+        "address1": "Building 195, 1st Floor, West of Abu Fatira Al Herafia",
+        "address2": "P.O. Box 114, AL-Qusour, 47402, Kuwait"
+      },
+      "phone": {
+        "title": "Phone Numbers"
+      },
+      "email": {
+        "title": "Email Address"
+      },
+      "hours": {
+        "title": "Working Hours",
+        "weekdays": "Sunday - Thursday: 8:00 AM - 6:00 PM",
+        "friday": "Friday: 8:00 AM - 12:00 PM",
+        "saturday": "Saturday: Closed"
+      }
+    },
+    "location": {
+      "title": "Company Location",
+      "mapTitle": "Middle East Environmental Laboratories Location"
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "description": "Contact us today to discuss your analytical testing requirements.",
+      "viewServices": "View Services",
+      "learnMore": "Learn More"
+    },
+    "form": {
+      "sections": {
+        "companyInfo": "Company Information",
+        "sampleDetails": "Sample & Testing Details",
+        "additionalInfo": "Additional Information",
+        "action": "Action"
+      },
+      "companyName": "Company Name",
+      "companyNamePlaceholder": "Enter your company name",
+      "contactPerson": "Contact Person",
+      "contactPersonPlaceholder": "Enter contact person name",
+      "contactNumber": "Contact Number",
+      "contactNumberPlaceholder": "+965 XXXX XXXX",
+      "email": "Email Address",
+      "emailPlaceholder": "your.email@example.com",
+      "sampleMatrix": "Sample Matrix",
+      "sampleMatrixPlaceholder": "Select sample type",
+      "matrixOptions": {
+        "water": "Water",
+        "soil": "Soil",
+        "chemical": "Chemical",
+        "food": "Food"
+      },
+      "analysisType": "Type of Analysis Required",
+      "analysisOptions": {
+        "chemical": "Chemical Analysis",
+        "physical": "Physical Analysis",
+        "microbiological": "Microbiological Analysis"
+      },
+      "selectMatrixFirst": "Please select a sample matrix first",
+      "numberOfSamples": "Number of Samples",
+      "numberOfSamplesPlaceholder": "Enter number",
+      "urgencyLevel": "Urgency Level",
+      "urgencyPlaceholder": "Select urgency",
+      "urgencyOptions": {
+        "routine": "Routine",
+        "urgent": "Urgent"
+      },
+      "additionalNotes": "Additional Notes / Specific Parameters",
+      "additionalNotesPlaceholder": "Enter any specific parameters or additional requirements...",
+      "submit": "Submit Inquiry",
+      "sending": "Submitting...",
+      "success": "Inquiry submitted successfully! We will contact you soon.",
+      "error": "Failed to submit inquiry. Please try again.",
+      "successModal": {
+        "title": "Inquiry Submitted Successfully!",
+        "message": "Thank you for reaching out to Middle East Environmental Laboratories. Our team will review your inquiry and get back to you shortly.",
+        "close": "Close"
+      }
+    }
+  },
+  "aboutPage": {
+    "badge": "About Our Laboratory",
+    "title": "About Us",
+    "heroDescription": "Learn more about our commitment to providing accurate, reliable, and timely environmental testing and analysis services.",
+    "companyName": "Middle East Environmental Laboratories W.L.L.",
+    "companyDescription": "Middle East Environmental Laboratories W.L.L. delivers high-quality, reliable environmental testing services that support compliance, sustainability, and informed decision-making. Our laboratory is equipped with state-of-the-art instruments and staffed by experienced professionals dedicated to excellence.",
+    "mission": {
+      "title": "Our Mission",
+      "description": "The mission of Middle East Environmental Laboratories W.L.L. is to provide accurate, timely, and trusted environmental testing and analysis services that help our clients make informed decisions and maintain regulatory compliance."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To provide superior services in Laboratory needs that advance the well-being of our community and this can only be achieved through our quality and differentiation."
+    },
+    "whyChooseUs": {
+      "title": "Why Choose Us",
+      "description": "Our commitment to excellence and precision ensures that you receive accurate, reliable results every time.",
+      "qualityAssurance": {
+        "title": "Quality Assurance",
+        "description": "Rigorous quality control processes ensure accurate and reliable test results you can trust."
+      },
+      "expertTeam": {
+        "title": "Expert Team",
+        "description": "Our team of experienced scientists and technicians bring expertise and dedication to every project."
+      },
+      "fastTurnaround": {
+        "title": "Fast Turnaround",
+        "description": "Quick and efficient testing with reliable delivery times to meet your deadlines."
+      }
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "description": "Contact us today to discuss your analytical testing requirements and discover how we can support your success.",
+      "getInTouch": "Get In Touch",
+      "viewServices": "View Services"
+    }
+  },
+  "companyProfilePage": {
+    "title": "Company Profile",
+    "heroDescription": "Discover our journey, capabilities, and commitment to environmental excellence",
+    "companyName": "Middle East Environmental Laboratories",
+    "browseProfile": "Browse the Profile",
+    "backToCover": "Back to Cover"
+  },
+  "gallery": {
+    "badge": "Our Facilities",
+    "title": "Gallery",
+    "description": "Take a virtual tour of our state-of-the-art laboratory facilities and advanced testing equipment that ensure accurate and reliable results.",
+    "cta": "Explore More Images",
+    "allCategories": "All Categories",
+    "hero": {
+      "badge": "Laboratory Gallery",
+      "title": "Our Laboratory Gallery",
+      "description": "Explore our state-of-the-art laboratory facilities and advanced testing equipment."
+    },
+    "images": {
+      "chemical": {
+        "title": "Chemical Analysis",
+        "description": "Expert chemist examining sample vials for precise chemical analysis",
+        "category": "Laboratory"
+      },
+      "equipment": {
+        "title": "Advanced Equipment",
+        "description": "State-of-the-art laboratory equipment setup for comprehensive testing",
+        "category": "Equipment"
+      },
+      "samples": {
+        "title": "Sample Collection",
+        "description": "Colorful chemical sample vials prepared for testing and analysis",
+        "category": "Chemistry"
+      },
+      "testing": {
+        "title": "Testing Process",
+        "description": "Laboratory technician conducting hands-on chemical testing procedures",
+        "category": "Laboratory"
+      },
+      "analysis": {
+        "title": "Sample Analysis",
+        "description": "Precision sample vials prepared for detailed analytical testing",
+        "category": "Quality"
+      },
+      "instruments": {
+        "title": "Analytical Instruments",
+        "description": "High-tech GC-MS analytical instrument for advanced chemical analysis",
+        "category": "Equipment"
+      }
+    }
+  },
+  "serviceDetail": {
+    "breadcrumb": {
+      "home": "Home",
+      "services": "Services"
+    },
+    "overview": {
+      "title": "Service Overview",
+      "turnaround": "Turnaround Time",
+      "certifications": "Certifications",
+      "standards": "Standards"
+    },
+    "subServices": {
+      "title": "Services We Provide",
+      "description": "Comprehensive testing solutions tailored to meet your specific requirements"
+    },
+    "parameters": {
+      "title": "Testing Parameters",
+      "description": "Our laboratory analyzes a comprehensive range of parameters to ensure accurate and reliable results."
+    },
+    "features": {
+      "title": "Key Features"
+    },
+    "certifications": {
+      "title": "Certifications"
+    },
+    "requirements": {
+      "title": "Sample Requirements"
+    },
+    "related": {
+      "title": "Related Services",
+      "description": "Explore other testing services that complement your needs"
+    },
+    "cta": {
+      "title": "Need This Testing Service?",
+      "description": "Contact our team of experts for a consultation or to request a detailed quote for {{serviceName}}.",
+      "requestQuote": "Request a Quote",
+      "contactUs": "Contact Us"
+    },
+    "navigation": {
+      "backToServices": "Back to All Services",
+      "returnHome": "Return to Home"
+    }
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "ourServices": "Our Services",
+    "contactInfo": "Contact Info",
+    "copyright": "© 2026 Middle East Environmental Laboratories Co. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "services": {
+      "water": "Water & Wastewater Testing",
+      "food": "Food Testing",
+      "soil": "Soil & Sludge Analysis",
+      "cosmetics": "Cosmetics Testing",
+      "environmental": "Environmental Monitoring",
+      "material": "Material Testing"
+    }
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: January 2026",
+    "intro1": "At Middle East Environmental Laboratories W.L.L, accessible from https://www.mideastlabs.com/, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by Middle East Environmental Laboratories W.L.L and how we use it.",
+    "intro2": "If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.",
+    "intro3": "This Privacy Policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collect in Middle East Environmental Laboratories W.L.L. This policy is not applicable to any information collected offline or via channels other than this website.",
+    "consent": {
+      "title": "Consent",
+      "text": "By using our website, you hereby consent to our Privacy Policy and agree to its terms."
+    },
+    "informationCollect": {
+      "title": "Information we collect",
+      "text1": "The personal information that you are asked to provide, and the reasons why you are asked to provide it, will be made clear to you at the point we ask you to provide your personal information.",
+      "text2": "If you contact us directly, we may receive additional information about you such as your name, email address, phone number, the contents of the message and/or attachments you may send us, and any other information you may choose to provide.",
+      "text3": "When you register for an Account, we may ask for your contact information, including items such as name, company name, address, email address, and telephone number."
+    },
+    "howWeUse": {
+      "title": "How we use your information",
+      "intro": "We use the information we collect in various ways, including to:",
+      "items": {
+        "provide": "Provide, operate, and maintain our website",
+        "improve": "Improve, personalize, and expand our website",
+        "understand": "Understand and analyze how you use our website",
+        "develop": "Develop new products, services, features, and functionality",
+        "communicate": "Communicate with you, either directly or through one of our partners, including for customer service, to provide you with updates and other information relating to the website, and for marketing and promotional purposes",
+        "sendEmails": "Send you emails",
+        "preventFraud": "Find and prevent fraud"
+      }
+    },
+    "logFiles": {
+      "title": "Log Files",
+      "text": "Middle East Environmental Laboratories W.L.L follows a standard procedure of using log files. These files log visitors when they visit websites. All hosting companies do this and a part of hosting services' analytics. The information collected by log files include internet protocol (IP) addresses, browser type, Internet Service Provider (ISP), date and time stamp, referring/exit pages, and possibly the number of clicks. These are not linked to any information that is personally identifiable. The purpose of the information is for analyzing trends, administering the site, tracking users' movement on the website, and gathering demographic information."
+    },
+    "advertisingPartners": {
+      "title": "Advertising Partners Privacy Policies",
+      "text1": "You may consult this list to find the Privacy Policy for each of the advertising partners of Middle East Environmental Laboratories W.L.L.",
+      "text2": "Third-party ad servers or ad networks uses technologies like cookies, JavaScript, or Web Beacons that are used in their respective advertisements and links that appear on Middle East Environmental Laboratories W.L.L, which are sent directly to users' browser. They automatically receive your IP address when this occurs. These technologies are used to measure the effectiveness of their advertising campaigns and/or to personalize the advertising content that you see on websites that you visit.",
+      "text3": "Note that Middle East Environmental Laboratories W.L.L has no access to or control over these cookies that are used by third-party advertisers."
+    },
+    "thirdParty": {
+      "title": "Third Party Privacy Policies",
+      "text1": "Middle East Environmental Laboratories W.L.L Privacy Policy does not apply to other advertisers or websites. Thus, we are advising you to consult the respective Privacy Policies of these third-party ad servers for more detailed information. It may include their practices and instructions about how to opt-out of certain options.",
+      "text2": "You can choose to disable cookies through your individual browser options. To know more detailed information about cookie management with specific web browsers, it can be found at the browsers' respective websites."
+    },
+    "ccpa": {
+      "title": "CCPA Privacy Rights (Do Not Sell My Personal Information)",
+      "intro": "Under the CCPA, among other rights, California consumers have the right to:",
+      "items": {
+        "request1": "Request that a business that collects a consumer's personal data disclose the categories and specific pieces of personal data that a business has collected about consumers.",
+        "request2": "Request that a business delete any personal data about the consumer that a business has collected.",
+        "request3": "Request that a business that sells a consumer's personal data, not sell the consumer's personal data."
+      },
+      "outro": "If you make a request, we have one month to respond to you. If you would like to exercise any of these rights, please contact us."
+    },
+    "gdpr": {
+      "title": "GDPR Data Protection Rights",
+      "intro": "We would like to make sure you are fully aware of all of your data protection rights. Every user is entitled to the following:",
+      "items": {
+        "access": "The right to access – You have the right to request copies of your personal data. We may charge you a small fee for this service.",
+        "rectification": "The right to rectification – You have the right to request that we correct any information you believe is inaccurate. You also have the right to request that we complete the information you believe is incomplete.",
+        "erasure": "The right to erasure – You have the right to request that we erase your personal data, under certain conditions.",
+        "restrict": "The right to restrict processing – You have the right to request that we restrict the processing of your personal data, under certain conditions.",
+        "object": "The right to object to processing – You have the right to object to our processing of your personal data, under certain conditions.",
+        "portability": "The right to data portability – You have the right to request that we transfer the data that we have collected to another organization, or directly to you, under certain conditions."
+      },
+      "outro": "If you make a request, we have one month to respond to you. If you would like to exercise any of these rights, please contact us."
+    },
+    "children": {
+      "title": "Children's Information",
+      "text1": "Another part of our priority is adding protection for children while using the internet. We encourage parents and guardians to observe, participate in, and/or monitor and guide their online activity.",
+      "text2": "Middle East Environmental Laboratories W.L.L does not knowingly collect any Personal Identifiable Information from children under the age of 13. If you think that your child provided this kind of information on our website, we strongly encourage you to contact us immediately and we will do our best efforts to promptly remove such information from our records."
+    },
+    "changes": {
+      "title": "Changes to This Privacy Policy",
+      "text": "We may update our Privacy Policy from time to time. Thus, we advise you to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page."
+    },
+    "contactUs": {
+      "title": "Contact Us",
+      "text": "If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us."
+    }
+  },
+  "termsOfService": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: January 2026",
+    "welcome": {
+      "title": "Welcome to Middle East Environmental Laboratories W.L.L",
+      "text1": "These terms and conditions outline the rules and regulations for the use of Middle East Environmental Laboratories W.L.L Website, located at Kuwait.",
+      "text2": "By accessing this website we assume you accept these terms and conditions. Do not continue to use mideastlabs.com if you do not agree to take all of the terms and conditions stated on this page.",
+      "text3": "The following terminology applies to these Terms and Conditions, Privacy Statement and Disclaimer Notice and all Agreements: \"Client\", \"You\" and \"Your\" refers to you, the person log on this website and compliant to the Company's terms and conditions. \"The Company\", \"Ourselves\", \"We\", \"Our\" and \"Us\", refers to our Company. \"Party\", \"Parties\", or \"Us\", refers to both the Client and ourselves. All terms refer to the offer, acceptance and consideration of payment necessary to undertake the process of our assistance to the Client in the most appropriate manner for the express purpose of meeting the Client's needs in respect of provision of the Company's stated services, in accordance with and subject to, prevailing law of Kuwait. Any use of the above terminology or other words in the singular, plural, capitalization and/or he/she or they, are taken as interchangeable and therefore as referring to same."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "text1": "We employ the use of cookies. By accessing mideastlabs.com, you agreed to use cookies in agreement with the Middle East Environmental Laboratories W.L.L Privacy Policy.",
+      "text2": "Most interactive websites use cookies to let us retrieve the user's details for each visit. Cookies are used by our website to enable the functionality of certain areas to make it easier for people visiting our website. Some of our affiliate/advertising partners may also use cookies."
+    }
+  },
+  "common": {
+    "required": "required",
+    "loading": "Loading..."
+  },
+  "whatsapp": {
+    "chatWithUs": "Chat with us on WhatsApp"
+  }
+}

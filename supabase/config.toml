@@ -1,0 +1,4 @@
+project_id = "vwkiqwwmotfzescjrnrb"
+
+[functions.publish-site-data]
+verify_jwt = false
